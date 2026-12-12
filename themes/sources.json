@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Comfy",
+    "repo": "Comfy-Themes/Spicetify",
+    "license": "WTFPL",
+    "commit": "0fd1d38141791b6cb4f66bc341ac83e7595cc87c",
+    "source_path": "Comfy/color.ini",
+    "file": "themes/Comfy-Themes__Spicetify/color.ini"
+  },
+  {
+    "name": "Bloom",
+    "repo": "nimsandu/spicetify-bloom",
+    "license": "MIT",
+    "commit": "654cfed682b94613b0029997ffafc1eadccc5bef",
+    "source_path": "src/color.ini",
+    "file": "themes/nimsandu__spicetify-bloom/color.ini"
+  },
+  {
+    "name": "Catppuccin",
+    "repo": "catppuccin/spicetify",
+    "license": "MIT",
+    "commit": "1ec645c4cf7f42f9792b9eeb1bb7930f94593277",
+    "source_path": "catppuccin/color.ini",
+    "file": "themes/catppuccin__spicetify/color.ini"
+  },
+  {
+    "name": "Fluent",
+    "repo": "williamckha/spicetify-fluent",
+    "license": "MIT",
+    "commit": "64b946af1ee4a5ed761d2f065c45b710e06bc123",
+    "source_path": "color.ini",
+    "file": "themes/williamckha__spicetify-fluent/color.ini"
+  },
+  {
+    "name": "Nord",
+    "repo": "Tetrax-10/Nord-Spotify",
+    "license": "MIT",
+    "commit": "2dbfc7d63db5844e80faa22aeb48f16bdcc52a40",
+    "source_path": "theme/color.ini",
+    "file": "themes/Tetrax-10__Nord-Spotify/color.ini"
+  },
+  {
+    "name": "Omni",
+    "repo": "getomni/spicetify",
+    "license": "MIT",
+    "commit": "253ae45d2cac2dc3d92a43193ea8f6d9e7e1d3aa",
+    "source_path": "color.ini",
+    "file": "themes/getomni__spicetify/color.ini"
+  },
+  {
+    "name": "Pioneer VFD",
+    "repo": "adainstarks/PioneerVFD",
+    "license": "MIT",
+    "commit": "5cdd3f579bac8a10e255c5494017891bb70752fb",
+    "source_path": "Themes/PioneerVFD/color.ini",
+    "file": "themes/adainstarks__PioneerVFD/color.ini"
+  },
+  {
+    "name": "ShadeX",
+    "repo": "sanoojes/Spicetify-ShadeX",
+    "license": "MIT",
+    "commit": "07df9ac3f130393ec26d7f1fd626a25955eb2a57",
+    "source_path": "remote/color.ini",
+    "file": "themes/sanoojes__Spicetify-ShadeX/color.ini"
+  },
+  {
+    "name": "Ambient Glass",
+    "repo": "eroxmerox/AmbientGlass",
+    "license": "MIT",
+    "commit": "0f5a48eacd2b4b5c002631d5c887218d216fc500",
+    "source_path": "color.ini",
+    "file": "themes/eroxmerox__AmbientGlass/color.ini"
+  },
+  {
+    "name": "Colorful",
+    "repo": "sanoojes/spicetify-colorful",
+    "license": "MIT",
+    "commit": "48364ea8ab304e35812c4b1ff4472802fc00a396",
+    "source_path": "src/color.ini",
+    "file": "themes/sanoojes__spicetify-colorful/color.ini"
+  },
+  {
+    "name": "Pocket",
+    "repo": "AroLucy/Pocket",
+    "license": "Unlicense",
+    "commit": "a5c3b2a2e781a86404c19a996a1048e782c08450",
+    "source_path": "Pocket/color.ini",
+    "file": "themes/AroLucy__Pocket/color.ini"
+  },
+  {
+    "name": "Retroblur",
+    "repo": "Motschen/Retroblur",
+    "license": "MIT",
+    "commit": "0a7b02b5e9f5f77bc20ff60b5afb8dfd15b1a7de",
+    "source_path": "color.ini",
+    "file": "themes/Motschen__Retroblur/color.ini"
+  },
+  {
+    "name": "Mirage",
+    "repo": "Passimoritz/spicetify-mirage",
+    "license": "MIT",
+    "commit": "92012682a30222b456bc9953e1d70b87351cfd7b",
+    "source_path": "Mirage/color.ini",
+    "file": "themes/Passimoritz__spicetify-mirage/color.ini"
+  },
+  {
+    "name": "Sweet Pastel",
+    "repo": "sweetpastel/spotify",
+    "license": "MIT",
+    "commit": "7efb73e62d87e26ae0605a4a95643c17ae57a315",
+    "source_path": "SweetPastel/color.ini",
+    "file": "themes/sweetpastel__spotify/color.ini"
+  },
+  {
+    "name": "Cleanest",
+    "repo": "Alex-Scuf/Cleanest",
+    "license": "MIT",
+    "commit": "00037e68daaf679832481985d37179a077b801d8",
+    "source_path": "color.ini",
+    "file": "themes/Alex-Scuf__Cleanest/color.ini"
+  },
+  {
+    "name": "Jasmine",
+    "repo": "axieum/jasmine-spicetify-theme",
+    "license": "MIT",
+    "commit": "62380423f1e417350da70cd8159a49251a084c7a",
+    "source_path": "color.ini",
+    "file": "themes/axieum__jasmine-spicetify-theme/color.ini"
+  },
+  {
+    "name": "Dracula",
+    "repo": "m0squdev/spicetify-dracula-theme",
+    "license": "MIT",
+    "commit": "160c99aa9ca39e99d11761b9e178155247e240fc",
+    "source_path": "Dracula/color.ini",
+    "file": "themes/m0squdev__spicetify-dracula-theme/color.ini"
+  },
+  {
+    "name": "Sequoia Monochrome Dark",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Monochrome-Dark/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Monochrome-Dark.ini"
+  },
+  {
+    "name": "Sequoia Monochrome Light",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Monochrome-Light/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Monochrome-Light.ini"
+  },
+  {
+    "name": "Sequoia Moonlight Dark",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Moonlight-Dark/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Moonlight-Dark.ini"
+  },
+  {
+    "name": "Sequoia Moonlight Light",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Moonlight-Light/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Moonlight-Light.ini"
+  },
+  {
+    "name": "Sequoia Retro Dark",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Retro-Dark/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Retro-Dark.ini"
+  },
+  {
+    "name": "Sequoia Retro Light",
+    "repo": "Sequoia-Theme/spicetify",
+    "license": "MIT",
+    "commit": "37946992b22650a59efa0b9942c76e932ebad80f",
+    "source_path": "Sequoia-Retro-Light/color.ini",
+    "file": "themes/Sequoia-Theme__spicetify/Sequoia-Retro-Light.ini"
+  },
+  {
+    "name": "Winter",
+    "repo": "S0D1UM666/spicetify-winter-theme",
+    "license": "MIT",
+    "commit": "b60097a3d480f500cef02cb00b6115fe1ebca1bd",
+    "source_path": "color.ini",
+    "file": "themes/S0D1UM666__spicetify-winter-theme/color.ini"
+  },
+  {
+    "name": "Better",
+    "repo": "daksh2k/Spicetify-stuff",
+    "license": "MIT",
+    "commit": "c53c30ab246ff32673bef24527e1a62fd935c7bf",
+    "source_path": "Themes/Better/color.ini",
+    "file": "themes/daksh2k__Spicetify-stuff/color.ini"
+  },
+  {
+    "name": "mcloud",
+    "repo": "mcloudHQ/mcloud",
+    "license": "MIT",
+    "commit": "0787b5d05a2cfde66a1b69119de7fbe78da99ead",
+    "source_path": "color.ini",
+    "file": "themes/mcloudHQ__mcloud/color.ini"
+  },
+  {
+    "name": "Yozakura Hiru",
+    "repo": "shunsui18/yozakura-spicetify",
+    "license": "MIT",
+    "commit": "09b4ab95ed7592645b654f63233abd52d6044341",
+    "source_path": "Themes/yozakura-hiru/color.ini",
+    "file": "themes/shunsui18__yozakura-spicetify/Yozakura-Hiru.ini"
+  },
+  {
+    "name": "Yozakura Yoru",
+    "repo": "shunsui18/yozakura-spicetify",
+    "license": "MIT",
+    "commit": "09b4ab95ed7592645b654f63233abd52d6044341",
+    "source_path": "Themes/yozakura-yoru/color.ini",
+    "file": "themes/shunsui18__yozakura-spicetify/Yozakura-Yoru.ini"
+  },
+  {
+    "name": "Graphite",
+    "repo": "negahs420/graphite-spicetify-theme",
+    "license": "MIT",
+    "commit": "a07ff848636fd923747917c7e1f74c1bf794c69d",
+    "source_path": "Themes/Graphite/color.ini",
+    "file": "themes/negahs420__graphite-spicetify-theme/color.ini"
+  }
+]

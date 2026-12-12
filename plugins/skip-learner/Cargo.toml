@@ -1,0 +1,15 @@
+[package]
+name = "skip-learner"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde_json = { workspace = true }
+kit = { path = "../kit" }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+extism-pdk = { workspace = true }

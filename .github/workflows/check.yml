@@ -1,0 +1,38 @@
+name: Check
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  marketplace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: plugins
+      - name: Plugin tests
+        working-directory: plugins
+        run: cargo test --locked
+      - name: Plugins build to WebAssembly
+        working-directory: plugins
+        run: cargo build --release --locked --target wasm32-unknown-unknown
+      - name: index.json is up to date
+        run: python3 tools/build_index.py --check
+      - name: index.json is valid
+        run: |
+          python3 - <<'PY'
+          import json, re
+          index = json.load(open("index.json"))
+          for m in index:
+              assert re.fullmatch(r"[A-Za-z0-9_-]{1,64}", m["id"]), m["id"]
+              assert m["kind"] in ("theme", "lyrics", "plugin"), m["id"]
+              if m["kind"] == "plugin":
+                  assert m["wasm_url"].startswith("https://") and len(m["sha256"]) == 64, m["id"]
+          print(f"{len(index)} add-ons OK")
+          PY

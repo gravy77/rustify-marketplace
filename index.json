@@ -1,0 +1,3592 @@
+[
+ {
+  "id": "better-shuffle",
+  "name": "Better Shuffle",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Shuffle without the annoyances: no song again within your last 50, no artist twice in a row. Albums play through, and a song you pick again is kept. Inspired by Spicetify's Shuffle+.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/better-shuffle.wasm",
+  "sha256": "f299aaf79779efcc7c7cd9dafdda848705c53174a2e02306b738dffae2dca9e7"
+ },
+ {
+  "id": "intro-skip",
+  "name": "Intro & Outro Skip",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Start songs 5 to 30 s in, move on before long outros, or sample 15 to 60 s of each song to scan a playlist fast. Inspired by Spicetify's skip-intro extensions.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/intro-skip.wasm",
+  "sha256": "a7e7f7fbcf70d34df2fd9076bee70f2b790cc2573281263f37cafa419c8d7ca2"
+ },
+ {
+  "id": "bookmarks",
+  "name": "Bookmarks",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Save the exact moment in a song and jump straight back to it later. Up to 30 bookmarks, kept between sessions. Inspired by Spicetify's Bookmark.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/bookmarks.wasm",
+  "sha256": "e8faecc3fc9dc388db3b310c08b4b500cd830ba2c6d328317f4a5ee8a3796e66"
+ },
+ {
+  "id": "repeat-count",
+  "name": "Repeat Count",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Play the current song 2, 3 or 5 times, then carry on with the queue. Repeat-one with a limit.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/repeat-count.wasm",
+  "sha256": "b0b98ca513f5a363db6ca81ff674014d2ae63e983b3a00a22b764bae11026f06"
+ },
+ {
+  "id": "listening-stats",
+  "name": "Listening Stats",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "All-time listening time, plays, top artists and top songs, kept on your PC. Inspired by Spicetify's Stats app.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/listening-stats.wasm",
+  "sha256": "5d112470c465abfe4d2ed45de92a957e0f30420c6141b06077d90d71bb10d11d"
+ },
+ {
+  "id": "skip-learner",
+  "name": "Skip Learner",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Learns the songs you keep skipping in the first seconds and skips them for you. Listen to one all the way and it's forgiven. Inspired by Spicetify's Trash Bin.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/skip-learner.wasm",
+  "sha256": "5f2cd3e62ed9c9708e837dd5fc123f602aab27702a6a108b2217b25ad4596ad2"
+ },
+ {
+  "id": "music-only",
+  "name": "Music Only",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "Skips podcast episodes and tracks under a minute, and optionally skits and interludes. Inspired by Spicetify's hide-podcasts extensions.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/music-only.wasm",
+  "sha256": "e7e3b97d69b4e9e12df8e00cffb285825082927fcf9b01b6262ed44435fd2e27"
+ },
+ {
+  "id": "focus-timer",
+  "name": "Focus Timer",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "plugin",
+  "description": "A Pomodoro timer in the player: music plays while you focus and pauses for each break. 25/5, 50/10 or 15/3 minutes.",
+  "wasm_url": "https://raw.githubusercontent.com/gravy77/rustify-marketplace/HEAD/wasm/focus-timer.wasm",
+  "sha256": "90db8acf8359052891312f7985d37c9e6ebb5db29df0f6741f25d709bde70512"
+ },
+ {
+  "id": "mk-cinema",
+  "name": "Cinema",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "lyrics",
+  "description": "Large centred lines over a darkened backdrop, like subtitles in a dark room.",
+  "lyrics": {
+   "size": 30,
+   "current_size": 38,
+   "weight": 800,
+   "align": "center",
+   "highlight": "white",
+   "dim": 0.18,
+   "spacing": 22,
+   "backdrop": 0.55
+  }
+ },
+ {
+  "id": "mk-neon",
+  "name": "Neon",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "lyrics",
+  "description": "Heavy type with the current line lit in your theme's accent colour.",
+  "lyrics": {
+   "size": 26,
+   "current_size": 34,
+   "weight": 900,
+   "align": "left",
+   "highlight": "accent",
+   "dim": 0.22,
+   "spacing": 16,
+   "backdrop": 0.3
+  }
+ },
+ {
+  "id": "mk-compact",
+  "name": "Compact",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "lyrics",
+  "description": "Smaller, tighter lines so more of the song fits on screen at once.",
+  "lyrics": {
+   "size": 18,
+   "current_size": 21,
+   "weight": 700,
+   "align": "left",
+   "highlight": "accent",
+   "dim": 0.45,
+   "spacing": 8,
+   "backdrop": 0.1
+  }
+ },
+ {
+  "id": "mk-readable",
+  "name": "Readable",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "lyrics",
+  "description": "High contrast for reading along: every line stays clear, the current one is a little bigger.",
+  "lyrics": {
+   "size": 24,
+   "current_size": 27,
+   "weight": 700,
+   "align": "left",
+   "highlight": "white",
+   "dim": 0.65,
+   "spacing": 14,
+   "backdrop": 0.4
+  }
+ },
+ {
+  "id": "mk-spotlight",
+  "name": "Spotlight",
+  "author": "Rustify Marketplace",
+  "version": "1.0",
+  "kind": "lyrics",
+  "description": "Only the current line really shows; everything else fades almost away.",
+  "lyrics": {
+   "size": 24,
+   "current_size": 40,
+   "weight": 900,
+   "align": "center",
+   "highlight": "accent",
+   "dim": 0.08,
+   "spacing": 26,
+   "backdrop": 0.45
+  }
+ },
+ {
+  "id": "sp-comfy-comfy",
+  "name": "Comfy",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#101320",
+   "panel": "#23283d",
+   "card": "#101320",
+   "hover": "#45495b",
+   "text": "#ffffff",
+   "subtext": "#b9bbbe",
+   "accent": "#7289da",
+   "ok": "#5c6fb1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-spotify",
+  "name": "Comfy Spotify",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Spotify scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#181818",
+   "panel": "#121212",
+   "card": "#282828",
+   "hover": "#1a1a1a",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#1db954",
+   "ok": "#1ed760",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-nord",
+  "name": "Comfy Nord",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Nord scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#2e3440",
+   "panel": "#2e3440",
+   "card": "#363d4c",
+   "hover": "#50555f",
+   "text": "#b2bccc",
+   "subtext": "#b2bccc",
+   "accent": "#8a99af",
+   "ok": "#718cad",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-everforest",
+  "name": "Comfy Everforest",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Everforest scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#272e33",
+   "panel": "#272e33",
+   "card": "#374145",
+   "hover": "#444747",
+   "text": "#d3c6aa",
+   "subtext": "#9aa79d",
+   "accent": "#a7c080",
+   "ok": "#aec984",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-kanagawa",
+  "name": "Comfy Kanagawa",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Kanagawa scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#f2ebbc",
+   "panel": "#f2ebbc",
+   "card": "#d5cea3",
+   "hover": "#d5cfaf",
+   "text": "#545464",
+   "subtext": "#545464",
+   "accent": "#43242b",
+   "ok": "#39395d",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-houjicha",
+  "name": "Comfy Houjicha",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Houjicha scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#473f3c",
+   "panel": "#473f3c",
+   "card": "#78645c",
+   "hover": "#574f4b",
+   "text": "#b59f92",
+   "subtext": "#997b6f",
+   "accent": "#b59f92",
+   "ok": "#b3a49a",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-kitty",
+  "name": "Comfy Kitty",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Kitty scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#941550",
+   "panel": "#c94985",
+   "card": "#de5ba5",
+   "hover": "#de4b90",
+   "text": "#ffffff",
+   "subtext": "#ffdddc",
+   "accent": "#ffffff",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-lunar",
+  "name": "Comfy Lunar",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Lunar scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#161616",
+   "panel": "#161616",
+   "card": "#303030",
+   "hover": "#2a2a2a",
+   "text": "#f3f3f3",
+   "subtext": "#cecece",
+   "accent": "#ebbcba",
+   "ok": "#0284e8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-deep",
+  "name": "Comfy Deep",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Deep scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#040614",
+   "panel": "#040614",
+   "card": "#0f1118",
+   "hover": "#0f1f28",
+   "text": "#4f9a87",
+   "subtext": "#406560",
+   "accent": "#106165",
+   "ok": "#4f9a87",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-velvet",
+  "name": "Comfy Velvet",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Velvet scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#080808",
+   "panel": "#1e1e1e",
+   "card": "#0f0f0f",
+   "hover": "#322324",
+   "text": "#ad434e",
+   "subtext": "#762f37",
+   "accent": "#552328",
+   "ok": "#552328",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-yami",
+  "name": "Comfy Yami",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Yami scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#0a0a10",
+   "panel": "#0a0a10",
+   "card": "#191923",
+   "hover": "#282831",
+   "text": "#d4d4d4",
+   "subtext": "#d4d4d4",
+   "accent": "#2b2a3d",
+   "ok": "#353447",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-hikari",
+  "name": "Comfy Hikari",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Hikari scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#0d0d14",
+   "panel": "#050406",
+   "card": "#1f132d",
+   "hover": "#1b1923",
+   "text": "#cdbbf9",
+   "subtext": "#8a7ea8",
+   "accent": "#cdbbf9",
+   "ok": "#90128b",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-catppuccin-latte",
+  "name": "Comfy Catppuccin latte",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Catppuccin latte scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#e6e9ef",
+   "panel": "#e6e9ef",
+   "card": "#bcc0cc",
+   "hover": "#ced3db",
+   "text": "#4c4f69",
+   "subtext": "#5c5f77",
+   "accent": "#ea76cb",
+   "ok": "#209fb5",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-catppuccin-frappe",
+  "name": "Comfy Catppuccin frappe",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Catppuccin frappe scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#292c3c",
+   "panel": "#292c3c",
+   "card": "#51576d",
+   "hover": "#3b4058",
+   "text": "#c6d0f5",
+   "subtext": "#b5bfe2",
+   "accent": "#f4b8e4",
+   "ok": "#85c1dc",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-catppuccin-macchiato",
+  "name": "Comfy Catppuccin macchiato",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Catppuccin macchiato scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#181926",
+   "panel": "#181926",
+   "card": "#494d64",
+   "hover": "#333645",
+   "text": "#cad3f5",
+   "subtext": "#b8c0e0",
+   "accent": "#f5bde6",
+   "ok": "#7dc4e4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-catppuccin-mocha",
+  "name": "Comfy Catppuccin mocha",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Catppuccin mocha scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#181825",
+   "panel": "#181825",
+   "card": "#45475a",
+   "hover": "#333645",
+   "text": "#cdd6f4",
+   "subtext": "#bac2de",
+   "accent": "#f5c2e7",
+   "ok": "#74c7ec",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-rose-pine",
+  "name": "Comfy Rose pine",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Rose pine scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#1f1d2e",
+   "panel": "#1f1d2e",
+   "card": "#403d52",
+   "hover": "#4d4a5f",
+   "text": "#e0def4",
+   "subtext": "#908caa",
+   "accent": "#ebbcba",
+   "ok": "#ebbcba",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-rose-pine-moon",
+  "name": "Comfy Rose pine moon",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Rose pine moon scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#2a273f",
+   "panel": "#2a273f",
+   "card": "#44415a",
+   "hover": "#504e66",
+   "text": "#e0def4",
+   "subtext": "#908caa",
+   "accent": "#ea9a97",
+   "ok": "#ea9a97",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-rose-pine-dawn",
+  "name": "Comfy Rose pine dawn",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Rose pine dawn scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#fffaf3",
+   "panel": "#fffaf3",
+   "card": "#dfdad9",
+   "hover": "#d4cfd1",
+   "text": "#575279",
+   "subtext": "#797593",
+   "accent": "#d7827e",
+   "ok": "#d7827e",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-mono",
+  "name": "Comfy Mono",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Mono scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#343434",
+   "hover": "#3b3b3b",
+   "text": "#ffffff",
+   "subtext": "#b9bbbe",
+   "accent": "#ffffff",
+   "ok": "#c5c5c5",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-sunset",
+  "name": "Comfy Sunset",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Sunset scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#cc9756",
+   "hover": "#3d3c32",
+   "text": "#ffce3f",
+   "subtext": "#fef3bb",
+   "accent": "#ffce3f",
+   "ok": "#bf9b30",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-neon",
+  "name": "Comfy Neon",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Neon scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#7fa1b5",
+   "hover": "#3b3b3b",
+   "text": "#588bae",
+   "subtext": "#eaffff",
+   "accent": "#588bae",
+   "ok": "#3b5d75",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-forest",
+  "name": "Comfy Forest",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Forest scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#5c6e59",
+   "hover": "#3b3b3b",
+   "text": "#b2c5b3",
+   "subtext": "#d5ddde",
+   "accent": "#3c5148",
+   "ok": "#f1f1f1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-sakura",
+  "name": "Comfy Sakura",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Sakura scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#d68ba2",
+   "hover": "#3d3838",
+   "text": "#fcb4ca",
+   "subtext": "#ffdcdc",
+   "accent": "#f42c38",
+   "ok": "#d48aa0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-comfy-vaporwave",
+  "name": "Comfy Vaporwave",
+  "author": "Comfy-Themes · Spicetify (WTFPL)",
+  "version": "0fd1d38",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Comfy, Vaporwave scheme. github.com/Comfy-Themes/Spicetify",
+  "theme": {
+   "base": "#171717",
+   "panel": "#171717",
+   "card": "#007f9e",
+   "hover": "#3b3b3b",
+   "text": "#01cdfe",
+   "subtext": "#eaffff",
+   "accent": "#ffd300",
+   "ok": "#118ba8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-dark",
+  "name": "Bloom Dark",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Dark scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#202330",
+   "panel": "#14141a",
+   "card": "#22222a",
+   "hover": "#30303a",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#00ffa1",
+   "ok": "#00ffa1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-light",
+  "name": "Bloom Light",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Light scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#f3f3f3",
+   "panel": "#f9f9f9",
+   "card": "#ffffff",
+   "hover": "#f3f3f3",
+   "text": "#1b1b1b",
+   "subtext": "#6d6d6d",
+   "accent": "#006bba",
+   "ok": "#006bba",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-darkmono",
+  "name": "Bloom Darkmono",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Darkmono scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#262626",
+   "panel": "#121212",
+   "card": "#1c1c1c",
+   "hover": "#373737",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#00ffa1",
+   "ok": "#00ffa1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-comfy",
+  "name": "Bloom Comfy",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Comfy scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#1a202e",
+   "panel": "#23283d",
+   "card": "#1e2233",
+   "hover": "#303650",
+   "text": "#ffffff",
+   "subtext": "#aaaaaa",
+   "accent": "#35b8f3",
+   "ok": "#35b8f3",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-darkgreen",
+  "name": "Bloom Darkgreen",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Darkgreen scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#101411",
+   "panel": "#1b2421",
+   "card": "#141a16",
+   "hover": "#33433d",
+   "text": "#bfffe8",
+   "subtext": "#7ca697",
+   "accent": "#bbf1dd",
+   "ok": "#bbf1dd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-coffee",
+  "name": "Bloom Coffee",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Coffee scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#33241a",
+   "panel": "#533a28",
+   "card": "#6a5139",
+   "hover": "#7c634b",
+   "text": "#fff7e5",
+   "subtext": "#e0d3b8",
+   "accent": "#f0ddc2",
+   "ok": "#f0ddc2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-violet",
+  "name": "Bloom Violet",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Violet scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#2d243b",
+   "panel": "#362c48",
+   "card": "#453a59",
+   "hover": "#5f517c",
+   "text": "#f1e9ff",
+   "subtext": "#cac3d9",
+   "accent": "#be98d9",
+   "ok": "#be98d9",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-bloom-dark-fluent",
+  "name": "Bloom Dark fluent",
+  "author": "nimsandu · spicetify-bloom (MIT)",
+  "version": "654cfed",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Bloom, Dark fluent scheme. github.com/nimsandu/spicetify-bloom",
+  "theme": {
+   "base": "#202020",
+   "panel": "#272727",
+   "card": "#323232",
+   "hover": "#424242",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#ffffff",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-catppuccin-frappe",
+  "name": "Catppuccin Frappe",
+  "author": "catppuccin · spicetify (MIT)",
+  "version": "1ec645c",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Catppuccin, Frappe scheme. github.com/catppuccin/spicetify",
+  "theme": {
+   "base": "#232634",
+   "panel": "#303446",
+   "card": "#414559",
+   "hover": "#404559",
+   "text": "#c6d0f5",
+   "subtext": "#c6d0f5",
+   "accent": "#838ba7",
+   "ok": "#949cbb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-catppuccin-latte",
+  "name": "Catppuccin Latte",
+  "author": "catppuccin · spicetify (MIT)",
+  "version": "1ec645c",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Catppuccin, Latte scheme. github.com/catppuccin/spicetify",
+  "theme": {
+   "base": "#dce0e8",
+   "panel": "#eff1f5",
+   "card": "#ccd0da",
+   "hover": "#dddee5",
+   "text": "#4c4f69",
+   "subtext": "#4c4f69",
+   "accent": "#8c8fa1",
+   "ok": "#7c7f93",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-catppuccin-macchiato",
+  "name": "Catppuccin Macchiato",
+  "author": "catppuccin · spicetify (MIT)",
+  "version": "1ec645c",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Catppuccin, Macchiato scheme. github.com/catppuccin/spicetify",
+  "theme": {
+   "base": "#181926",
+   "panel": "#24273a",
+   "card": "#363a4f",
+   "hover": "#363b4f",
+   "text": "#cad3f5",
+   "subtext": "#cad3f5",
+   "accent": "#8087a2",
+   "ok": "#939ab7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "author": "catppuccin · spicetify (MIT)",
+  "version": "1ec645c",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Catppuccin, Mocha scheme. github.com/catppuccin/spicetify",
+  "theme": {
+   "base": "#11111b",
+   "panel": "#1e1e2e",
+   "card": "#313244",
+   "hover": "#313344",
+   "text": "#cdd6f4",
+   "subtext": "#cdd6f4",
+   "accent": "#7f849c",
+   "ok": "#9399b2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-fluent-light",
+  "name": "Fluent Light",
+  "author": "williamckha · spicetify-fluent (MIT)",
+  "version": "64b946a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Fluent, Light scheme. github.com/williamckha/spicetify-fluent",
+  "theme": {
+   "base": "#f3f3f3",
+   "panel": "#f9f9f9",
+   "card": "#fdfdfd",
+   "hover": "#ebebeb",
+   "text": "#1b1b1b",
+   "subtext": "#6d6d6d",
+   "accent": "#ffffff",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-fluent-dracula",
+  "name": "Fluent Dracula",
+  "author": "williamckha · spicetify-fluent (MIT)",
+  "version": "64b946a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Fluent, Dracula scheme. github.com/williamckha/spicetify-fluent",
+  "theme": {
+   "base": "#282a36",
+   "panel": "#282a36",
+   "card": "#44475a",
+   "hover": "#525566",
+   "text": "#f8f8f2",
+   "subtext": "#6272a4",
+   "accent": "#f8f8f2",
+   "ok": "#50fa7b",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-fluent-comfy",
+  "name": "Fluent Comfy",
+  "author": "williamckha · spicetify-fluent (MIT)",
+  "version": "64b946a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Fluent, Comfy scheme. github.com/williamckha/spicetify-fluent",
+  "theme": {
+   "base": "#1a202e",
+   "panel": "#23283d",
+   "card": "#1e2233",
+   "hover": "#303443",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#ffffff",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-nord-spotify",
+  "name": "Nord",
+  "author": "Tetrax-10 · Nord-Spotify (MIT)",
+  "version": "2dbfc7d",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Nord. github.com/Tetrax-10/Nord-Spotify",
+  "theme": {
+   "base": "#121212",
+   "panel": "#121212",
+   "card": "#121212",
+   "hover": "#dedede",
+   "text": "#b3b3b3",
+   "subtext": "#b3b3b3",
+   "accent": "#1db954",
+   "ok": "#1ed760",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-omni-base",
+  "name": "Omni",
+  "author": "getomni · spicetify (MIT)",
+  "version": "253ae45",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Omni. github.com/getomni/spicetify",
+  "theme": {
+   "base": "#191622",
+   "panel": "#191622",
+   "card": "#191622",
+   "hover": "#988bc7",
+   "text": "#e1e1e6",
+   "subtext": "#e1e1e6",
+   "accent": "#5a4b81",
+   "ok": "#988bc7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pioneer-vfd-pioneervfd",
+  "name": "Pioneer VFD",
+  "author": "adainstarks · PioneerVFD (MIT)",
+  "version": "5cdd3f5",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pioneer VFD. github.com/adainstarks/PioneerVFD",
+  "theme": {
+   "base": "#6a7075",
+   "panel": "#02060c",
+   "card": "#06121e",
+   "hover": "#1a3a5c",
+   "text": "#3ce0ee",
+   "subtext": "#06b2c5",
+   "accent": "#079eaf",
+   "ok": "#00ffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-dark",
+  "name": "ShadeX Dark",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Dark scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#212121",
+   "panel": "#121212",
+   "card": "#212121",
+   "hover": "#333333",
+   "text": "#ffffff",
+   "subtext": "#aaaaaa",
+   "accent": "#00ffa1",
+   "ok": "#00ffa1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-light",
+  "name": "ShadeX Light",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Light scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#f0f4f8",
+   "panel": "#f0f4f8",
+   "card": "#f0f4f8",
+   "hover": "#dde1e5",
+   "text": "#060606",
+   "subtext": "#202020",
+   "accent": "#00befd",
+   "ok": "#00befd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-comfy",
+  "name": "ShadeX Comfy",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Comfy scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#1e2233",
+   "panel": "#23283d",
+   "card": "#1e2233",
+   "hover": "#303443",
+   "text": "#ffffff",
+   "subtext": "#aaaaaa",
+   "accent": "#35b8f3",
+   "ok": "#35b8f3",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-darkgreen",
+  "name": "ShadeX Darkgreen",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Darkgreen scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#141a16",
+   "panel": "#1b2421",
+   "card": "#141a16",
+   "hover": "#222c27",
+   "text": "#bfffe8",
+   "subtext": "#7ca697",
+   "accent": "#bbf1dd",
+   "ok": "#bbf1dd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-coffee",
+  "name": "ShadeX Coffee",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Coffee scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#6a5139",
+   "panel": "#533a28",
+   "card": "#6a5139",
+   "hover": "#765e47",
+   "text": "#fff7e5",
+   "subtext": "#e0d3b8",
+   "accent": "#f0ddc2",
+   "ok": "#f0ddc2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-violet",
+  "name": "ShadeX Violet",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Violet scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#453a59",
+   "panel": "#362c48",
+   "card": "#453a59",
+   "hover": "#534866",
+   "text": "#f1e9ff",
+   "subtext": "#cac3d9",
+   "accent": "#be98d9",
+   "ok": "#be98d9",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-dark-fluent",
+  "name": "ShadeX Dark fluent",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Dark fluent scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#323232",
+   "panel": "#272727",
+   "card": "#323232",
+   "hover": "#424242",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#00befd",
+   "ok": "#00befd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-dark-bloom",
+  "name": "ShadeX Dark bloom",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Dark bloom scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#22222a",
+   "panel": "#14141a",
+   "card": "#22222a",
+   "hover": "#34343b",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#00ffa1",
+   "ok": "#00ffa1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-midnight-catppuccin",
+  "name": "ShadeX Midnight catppuccin",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Midnight catppuccin scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#3e4058",
+   "panel": "#11111b",
+   "card": "#3e4058",
+   "hover": "#494c64",
+   "text": "#cdd6f4",
+   "subtext": "#a6adc8",
+   "accent": "#cdd6f4",
+   "ok": "#cdd6f4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-biscuit",
+  "name": "ShadeX Biscuit",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Biscuit scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#3c3030",
+   "panel": "#191414",
+   "card": "#3c3030",
+   "hover": "#493c3b",
+   "text": "#dcc9bc",
+   "subtext": "#9c8181",
+   "accent": "#dcc9bc",
+   "ok": "#dcc9bc",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-greenland",
+  "name": "ShadeX Greenland",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Greenland scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#2b413c",
+   "panel": "#0a211f",
+   "card": "#2b413c",
+   "hover": "#3a5048",
+   "text": "#e9fad4",
+   "subtext": "#b2ffcb",
+   "accent": "#e9fad4",
+   "ok": "#e9fad4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-macos",
+  "name": "ShadeX Macos",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Macos scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#383838",
+   "panel": "#191919",
+   "card": "#383838",
+   "hover": "#474747",
+   "text": "#f8f8f8",
+   "subtext": "#cecece",
+   "accent": "#0860f2",
+   "ok": "#0860f2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-shadex-tidal",
+  "name": "ShadeX Tidal",
+  "author": "sanoojes · Spicetify-ShadeX (MIT)",
+  "version": "07df9ac",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme ShadeX, Tidal scheme. github.com/sanoojes/Spicetify-ShadeX",
+  "theme": {
+   "base": "#242528",
+   "panel": "#17171a",
+   "card": "#242528",
+   "hover": "#ffffff",
+   "text": "#ffffff",
+   "subtext": "#fcfcfc",
+   "accent": "#ffffff",
+   "ok": "#00ffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-ambient-glass-base",
+  "name": "Ambient Glass",
+  "author": "eroxmerox · AmbientGlass (MIT)",
+  "version": "0f5a48e",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Ambient Glass. github.com/eroxmerox/AmbientGlass",
+  "theme": {
+   "base": "#080810",
+   "panel": "#040408",
+   "card": "#12121e",
+   "hover": "#1e1e30",
+   "text": "#ffffff",
+   "subtext": "#a0a0b8",
+   "accent": "#6b4fbb",
+   "ok": "#8b6fdb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-base",
+  "name": "Colorful Base",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Base scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#000000",
+   "panel": "#000000",
+   "card": "#000000",
+   "hover": "#797979",
+   "text": "#ffffff",
+   "subtext": "#f0f0f0",
+   "accent": "#24b558",
+   "ok": "#24b558",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-white",
+  "name": "Colorful White",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, White scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#eff1f5",
+   "panel": "#eff1f5",
+   "card": "#eff1f5",
+   "hover": "#7c7f93",
+   "text": "#4c4f69",
+   "subtext": "#5c5f77",
+   "accent": "#8c8fa1",
+   "ok": "#7c7f93",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-dracula",
+  "name": "Colorful Dracula",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Dracula scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#44475a",
+   "panel": "#44475a",
+   "card": "#6272a4",
+   "hover": "#bd93f9",
+   "text": "#f8f8f2",
+   "subtext": "#f8f8f2",
+   "accent": "#ffb86c",
+   "ok": "#8be9fd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-nord-light",
+  "name": "Colorful Nord light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Nord light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#eceff4",
+   "panel": "#eceff4",
+   "card": "#ebcb8b",
+   "hover": "#4c566a",
+   "text": "#2e3440",
+   "subtext": "#3b4252",
+   "accent": "#81a1c1",
+   "ok": "#81a1c1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-nord-dark",
+  "name": "Colorful Nord dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Nord dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#2e3440",
+   "panel": "#2e3440",
+   "card": "#2e3440",
+   "hover": "#d8dee9",
+   "text": "#eceff4",
+   "subtext": "#e5e9f0",
+   "accent": "#81a1c1",
+   "ok": "#81a1c1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-purple",
+  "name": "Colorful Purple",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Purple scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#0a0e14",
+   "panel": "#0a0e14",
+   "card": "#0a0e14",
+   "hover": "#645275",
+   "text": "#f1eaff",
+   "subtext": "#f1eaff",
+   "accent": "#c76af6",
+   "ok": "#6f3c89",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-samurai",
+  "name": "Colorful Samurai",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Samurai scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#461217",
+   "panel": "#461217",
+   "card": "#461217",
+   "hover": "#909090",
+   "text": "#ebdbb2",
+   "subtext": "#ebdbb2",
+   "accent": "#e7a52d",
+   "ok": "#e7a52d",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-beach-sunset",
+  "name": "Colorful Beach sunset",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Beach sunset scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#262626",
+   "panel": "#262626",
+   "card": "#262626",
+   "hover": "#d1d6e2",
+   "text": "#ffffff",
+   "subtext": "#f0f0f0",
+   "accent": "#f1a84f",
+   "ok": "#c98430",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-gruvbox",
+  "name": "Colorful Gruvbox",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Gruvbox scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#292828",
+   "panel": "#292828",
+   "card": "#3c3836",
+   "hover": "#d5c4a1",
+   "text": "#fbf1c7",
+   "subtext": "#d5c4a1",
+   "accent": "#fb4934",
+   "ok": "#cc241d",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-gruvbox-material-dark",
+  "name": "Colorful Gruvbox material dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Gruvbox material dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#292828",
+   "panel": "#292828",
+   "card": "#3c3836",
+   "hover": "#d5c4a1",
+   "text": "#fbf1c7",
+   "subtext": "#d5c4a1",
+   "accent": "#a9b665",
+   "ok": "#a9b665",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-rosepine",
+  "name": "Colorful Rosepine",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Rosepine scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#191724",
+   "panel": "#191724",
+   "card": "#191724",
+   "hover": "#797979",
+   "text": "#ebbcba",
+   "subtext": "#f0f0f0",
+   "accent": "#31748f",
+   "ok": "#31748f",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-lunar",
+  "name": "Colorful Lunar",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Lunar scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#161616",
+   "panel": "#161616",
+   "card": "#161616",
+   "hover": "#202020",
+   "text": "#f3f3f3",
+   "subtext": "#cecece",
+   "accent": "#3281ea",
+   "ok": "#0284e8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-catppuccin-frappe",
+  "name": "Colorful Catppuccin frappe",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Catppuccin frappe scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#303446",
+   "panel": "#303446",
+   "card": "#303446",
+   "hover": "#949cbb",
+   "text": "#c6d0f5",
+   "subtext": "#b5bfe2",
+   "accent": "#838ba7",
+   "ok": "#949cbb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-catppuccin-macchiato",
+  "name": "Colorful Catppuccin macchiato",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Catppuccin macchiato scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#24273a",
+   "panel": "#24273a",
+   "card": "#24273a",
+   "hover": "#939ab7",
+   "text": "#cad3f5",
+   "subtext": "#b8c0e0",
+   "accent": "#8087a2",
+   "ok": "#939ab7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-catppuccin-mocha",
+  "name": "Colorful Catppuccin mocha",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Catppuccin mocha scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#1e1e2e",
+   "panel": "#1e1e2e",
+   "card": "#1e1e2e",
+   "hover": "#9399b2",
+   "text": "#cdd6f4",
+   "subtext": "#bac2de",
+   "accent": "#7f849c",
+   "ok": "#9399b2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-blue-dark",
+  "name": "Colorful Blue dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Blue dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#1e2529",
+   "panel": "#1e2529",
+   "card": "#171d20",
+   "hover": "#bde6fb",
+   "text": "#bde6fb",
+   "subtext": "#6d8692",
+   "accent": "#bde6fb",
+   "ok": "#bde6fb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-blue-light",
+  "name": "Colorful Blue light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Blue light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#f5f7fa",
+   "panel": "#f5f7fa",
+   "card": "#ffffff",
+   "hover": "#22c5fd",
+   "text": "#123354",
+   "subtext": "#8495a7",
+   "accent": "#22c5fd",
+   "ok": "#22c5fd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-gray-dark",
+  "name": "Colorful Gray dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Gray dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#202020",
+   "panel": "#202020",
+   "card": "#191919",
+   "hover": "#ffffff",
+   "text": "#ffffff",
+   "subtext": "#909090",
+   "accent": "#ffffff",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-gray-light",
+  "name": "Colorful Gray light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Gray light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#f7f7f7",
+   "panel": "#f7f7f7",
+   "card": "#ffffff",
+   "hover": "#61717c",
+   "text": "#29292a",
+   "subtext": "#909091",
+   "accent": "#61717c",
+   "ok": "#61717c",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-green-dark",
+  "name": "Colorful Green dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Green dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#1b2421",
+   "panel": "#1b2421",
+   "card": "#151c19",
+   "hover": "#bbf1dd",
+   "text": "#bbf1dd",
+   "subtext": "#6b8a7f",
+   "accent": "#bbf1dd",
+   "ok": "#bbf1dd",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-green-light",
+  "name": "Colorful Green light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Green light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#f6f9f9",
+   "panel": "#f6f9f9",
+   "card": "#e5eceb",
+   "hover": "#2ae18e",
+   "text": "#19483e",
+   "subtext": "#88a19c",
+   "accent": "#2ae18e",
+   "ok": "#2ae18e",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-orange-dark",
+  "name": "Colorful Orange dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Orange dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#271e1b",
+   "panel": "#271e1b",
+   "card": "#1e1715",
+   "hover": "#fcc8b4",
+   "text": "#fcc8b4",
+   "subtext": "#927367",
+   "accent": "#fcc8b4",
+   "ok": "#fcc8b4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-orange-light",
+  "name": "Colorful Orange light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Orange light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#faf8f7",
+   "panel": "#faf8f7",
+   "card": "#ffffff",
+   "hover": "#ff8265",
+   "text": "#563b25",
+   "subtext": "#a89a8e",
+   "accent": "#ff8265",
+   "ok": "#ff8265",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-purple-dark",
+  "name": "Colorful Purple dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Purple dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#221f26",
+   "panel": "#221f26",
+   "card": "#1a181e",
+   "hover": "#d8c4f1",
+   "text": "#d8c4f1",
+   "subtext": "#7d718c",
+   "accent": "#d8c4f1",
+   "ok": "#d8c4f1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-purple-light",
+  "name": "Colorful Purple light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Purple light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#f9f7f9",
+   "panel": "#f9f7f9",
+   "card": "#ffffff",
+   "hover": "#9f74e7",
+   "text": "#402b4d",
+   "subtext": "#9d91a3",
+   "accent": "#9f74e7",
+   "ok": "#9f74e7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-red-dark",
+  "name": "Colorful Red dark",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Red dark scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#271b1b",
+   "panel": "#271b1b",
+   "card": "#1e1515",
+   "hover": "#fdb4b4",
+   "text": "#fdb4b4",
+   "subtext": "#6d8692",
+   "accent": "#fdb4b4",
+   "ok": "#fdb4b4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-red-light",
+  "name": "Colorful Red light",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Red light scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#faf7f6",
+   "panel": "#faf7f6",
+   "card": "#ffffff",
+   "hover": "#ff5966",
+   "text": "#572920",
+   "subtext": "#a9908b",
+   "accent": "#ff5966",
+   "ok": "#ff5966",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-rose-pine",
+  "name": "Colorful Rose pine",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Rose pine scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#191724",
+   "panel": "#191724",
+   "card": "#26233a",
+   "hover": "#ebbcba",
+   "text": "#e0def4",
+   "subtext": "#908caa",
+   "accent": "#ebbcba",
+   "ok": "#ebbcba",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-rose-pine-moon",
+  "name": "Colorful Rose pine moon",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Rose pine moon scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#232136",
+   "panel": "#232136",
+   "card": "#393552",
+   "hover": "#ebbcba",
+   "text": "#e0def4",
+   "subtext": "#908caa",
+   "accent": "#ebbcba",
+   "ok": "#ebbcba",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-rose-pine-dawn",
+  "name": "Colorful Rose pine dawn",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Rose pine dawn scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#f2e9e1",
+   "panel": "#f2e9e1",
+   "card": "#faf4ed",
+   "hover": "#d7827e",
+   "text": "#575279",
+   "subtext": "#797593",
+   "accent": "#d7827e",
+   "ok": "#d7827e",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-tokyo-night",
+  "name": "Colorful Tokyo night",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Tokyo night scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#242638",
+   "panel": "#242638",
+   "card": "#1c1d2b",
+   "hover": "#b5b9d6",
+   "text": "#b5b9d6",
+   "subtext": "#747f8d",
+   "accent": "#b5b9d6",
+   "ok": "#b5b9d6",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-biscuit",
+  "name": "Colorful Biscuit",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Biscuit scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#191414",
+   "panel": "#191414",
+   "card": "#191414",
+   "hover": "#292221",
+   "text": "#dcc9bc",
+   "subtext": "#dcc9bc",
+   "accent": "#e46a3a",
+   "ok": "#e46a3a",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-midnight-catppuccin",
+  "name": "Colorful Midnight catppuccin",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Midnight catppuccin scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#11111b",
+   "panel": "#11111b",
+   "card": "#11111b",
+   "hover": "#20212c",
+   "text": "#cdd6f4",
+   "subtext": "#cdd6f4",
+   "accent": "#f5c2e7",
+   "ok": "#f5c2e7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-greenland",
+  "name": "Colorful Greenland",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Greenland scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#0a211f",
+   "panel": "#0a211f",
+   "card": "#0a211f",
+   "hover": "#1c322d",
+   "text": "#e9fad4",
+   "subtext": "#e9fad4",
+   "accent": "#b2ffcb",
+   "ok": "#b2ffcb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-gin24",
+  "name": "Colorful Gin24",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Gin24 scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#14282d",
+   "panel": "#14282d",
+   "card": "#14282d",
+   "hover": "#25393b",
+   "text": "#e6fadc",
+   "subtext": "#e6fadc",
+   "accent": "#beff5a",
+   "ok": "#beff5a",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-synthwave84",
+  "name": "Colorful Synthwave84",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Synthwave84 scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#2a2139",
+   "panel": "#2a2139",
+   "card": "#2a2139",
+   "hover": "#3b3248",
+   "text": "#fff5f6",
+   "subtext": "#fff5f6",
+   "accent": "#ff7edb",
+   "ok": "#ff7edb",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-colorful-pichu",
+  "name": "Colorful Pichu",
+  "author": "sanoojes · spicetify-colorful (MIT)",
+  "version": "48364ea",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Colorful, Pichu scheme. github.com/sanoojes/spicetify-colorful",
+  "theme": {
+   "base": "#48282e",
+   "panel": "#48282e",
+   "card": "#48282e",
+   "hover": "#55363c",
+   "text": "#efd2d8",
+   "subtext": "#efd2d8",
+   "accent": "#d2798c",
+   "ok": "#d2798c",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-pink",
+  "name": "Pocket Pink",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Pink scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#ffa6a6",
+   "ok": "#ffa6a6",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-blue",
+  "name": "Pocket Blue",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Blue scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#7197db",
+   "ok": "#7197db",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-red",
+  "name": "Pocket Red",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Red scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#db717b",
+   "ok": "#db717b",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-green",
+  "name": "Pocket Green",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Green scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#71db9b",
+   "ok": "#71db9b",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-yellow",
+  "name": "Pocket Yellow",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Yellow scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#dbba71",
+   "ok": "#dbba71",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-pocket-purple",
+  "name": "Pocket Purple",
+  "author": "AroLucy · Pocket (Unlicense)",
+  "version": "a5c3b2a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Pocket, Purple scheme. github.com/AroLucy/Pocket",
+  "theme": {
+   "base": "#0d0d0d",
+   "panel": "#141414",
+   "card": "#242424",
+   "hover": "#363636",
+   "text": "#ffffff",
+   "subtext": "#b3b3b3",
+   "accent": "#7871db",
+   "ok": "#7871db",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-dream",
+  "name": "Retroblur Dream",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Dream scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#aa00ff",
+   "text": "#ffffff",
+   "subtext": "#f70bff",
+   "accent": "#aa00ff",
+   "ok": "#aa00ff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-water",
+  "name": "Retroblur Water",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Water scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#00bbff",
+   "text": "#ffffff",
+   "subtext": "#1d7af5",
+   "accent": "#00bbff",
+   "ok": "#00bbff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-lush",
+  "name": "Retroblur Lush",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Lush scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#b0fd68",
+   "text": "#ffffff",
+   "subtext": "#68fdab",
+   "accent": "#b0fd68",
+   "ok": "#b0fd68",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-sun",
+  "name": "Retroblur Sun",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Sun scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#ceeb26",
+   "text": "#ffffff",
+   "subtext": "#ebc726",
+   "accent": "#ceeb26",
+   "ok": "#ceeb26",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-sunset",
+  "name": "Retroblur Sunset",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Sunset scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#ebb726",
+   "text": "#ffffff",
+   "subtext": "#f54e4e",
+   "accent": "#ebb726",
+   "ok": "#ebb726",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-retroblur-mercy",
+  "name": "Retroblur Mercy",
+  "author": "Motschen · Retroblur (MIT)",
+  "version": "0a7b02b",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Retroblur, Mercy scheme. github.com/Motschen/Retroblur",
+  "theme": {
+   "base": "#0c0e14",
+   "panel": "#0c0e14",
+   "card": "#1a181e",
+   "hover": "#a10003",
+   "text": "#ffffff",
+   "subtext": "#ff0105",
+   "accent": "#a10003",
+   "ok": "#a10003",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-mirage",
+  "name": "Mirage",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#0b0a12",
+   "panel": "#07060c",
+   "card": "#14121e",
+   "hover": "#1c1929",
+   "text": "#f5f3ff",
+   "subtext": "#b9b4cc",
+   "accent": "#b69cff",
+   "ok": "#d4c6ff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-obsidian",
+  "name": "Mirage Obsidian",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage, Obsidian scheme. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#090909",
+   "panel": "#050505",
+   "card": "#121212",
+   "hover": "#1a1a1a",
+   "text": "#f2f2f2",
+   "subtext": "#a8a8a8",
+   "accent": "#e8e8e8",
+   "ok": "#ffffff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-sakura",
+  "name": "Mirage Sakura",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage, Sakura scheme. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#12090e",
+   "panel": "#0e070b",
+   "card": "#1c0f17",
+   "hover": "#26141e",
+   "text": "#fff2f6",
+   "subtext": "#d9b3c1",
+   "accent": "#ff8fb8",
+   "ok": "#ffb8d2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-abyss",
+  "name": "Mirage Abyss",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage, Abyss scheme. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#050d11",
+   "panel": "#03090c",
+   "card": "#0a171d",
+   "hover": "#0e1e25",
+   "text": "#eafbff",
+   "subtext": "#9cc3cf",
+   "accent": "#4fe3ff",
+   "ok": "#9af0ff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-ember",
+  "name": "Mirage Ember",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage, Ember scheme. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#100a07",
+   "panel": "#0c0705",
+   "card": "#1a110c",
+   "hover": "#241811",
+   "text": "#fff6ee",
+   "subtext": "#d6b8a0",
+   "accent": "#ff9f45",
+   "ok": "#ffc48a",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mirage-pearl",
+  "name": "Mirage Pearl",
+  "author": "Passimoritz · spicetify-mirage (MIT)",
+  "version": "9201268",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Mirage, Pearl scheme. github.com/Passimoritz/spicetify-mirage",
+  "theme": {
+   "base": "#eeeaf6",
+   "panel": "#f4f1fa",
+   "card": "#ffffff",
+   "hover": "#e7e2f2",
+   "text": "#1d1a2b",
+   "subtext": "#5d5873",
+   "accent": "#6b4ee6",
+   "ok": "#4f35c9",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sweet-pastel-darkgreen",
+  "name": "Sweet Pastel",
+  "author": "sweetpastel · spotify (MIT)",
+  "version": "7efb73e",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sweet Pastel. github.com/sweetpastel/spotify",
+  "theme": {
+   "base": "#22262a",
+   "panel": "#1b1f23",
+   "card": "#161a1e",
+   "hover": "#21282e",
+   "text": "#a3cbe7",
+   "subtext": "#ffdede",
+   "accent": "#ffdede",
+   "ok": "#a3cbe7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-cleanest-base",
+  "name": "Cleanest",
+  "author": "Alex-Scuf · Cleanest (MIT)",
+  "version": "00037e6",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Cleanest. github.com/Alex-Scuf/Cleanest",
+  "theme": {
+   "base": "#000000",
+   "panel": "#0a0a0a",
+   "card": "#191919",
+   "hover": "#2b2b2b",
+   "text": "#ffffff",
+   "subtext": "#f0f0f0",
+   "accent": "#30bf63",
+   "ok": "#30bf63",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-jasmine-light",
+  "name": "Jasmine Light",
+  "author": "axieum · jasmine-spicetify-theme (MIT)",
+  "version": "6238042",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Jasmine, Light scheme. github.com/axieum/jasmine-spicetify-theme",
+  "theme": {
+   "base": "#fafafa",
+   "panel": "#fafafa",
+   "card": "#f0f6fa",
+   "hover": "#ebebeb",
+   "text": "#4cb7ff",
+   "subtext": "#3d3d3d",
+   "accent": "#4cb7ff",
+   "ok": "#4cb7ff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-jasmine-dark",
+  "name": "Jasmine Dark",
+  "author": "axieum · jasmine-spicetify-theme (MIT)",
+  "version": "6238042",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Jasmine, Dark scheme. github.com/axieum/jasmine-spicetify-theme",
+  "theme": {
+   "base": "#262831",
+   "panel": "#262831",
+   "card": "#2d333d",
+   "hover": "#313440",
+   "text": "#96dfff",
+   "subtext": "#f7f7f7",
+   "accent": "#96dfff",
+   "ok": "#96dfff",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-dracula-base",
+  "name": "Dracula",
+  "author": "m0squdev · spicetify-dracula-theme (MIT)",
+  "version": "160c99a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Dracula. github.com/m0squdev/spicetify-dracula-theme",
+  "theme": {
+   "base": "#282a36",
+   "panel": "#282a36",
+   "card": "#44475a",
+   "hover": "#b3b3b3",
+   "text": "#f8f8f2",
+   "subtext": "#b3b3b3",
+   "accent": "#bd93f9",
+   "ok": "#bd93f9",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-monochrome-dark-variables",
+  "name": "Sequoia Monochrome Dark",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Monochrome Dark. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#111216",
+   "panel": "#0f1014",
+   "card": "#111216",
+   "hover": "#1a1b20",
+   "text": "#868690",
+   "subtext": "#575861",
+   "accent": "#b6bac8",
+   "ok": "#999eb2",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-monochrome-light-variables",
+  "name": "Sequoia Monochrome Light",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Monochrome Light. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#e2e3e8",
+   "panel": "#edeef2",
+   "card": "#e2e3e8",
+   "hover": "#d3d4d9",
+   "text": "#282930",
+   "subtext": "#42434e",
+   "accent": "#454752",
+   "ok": "#525666",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-moonlight-dark-variables",
+  "name": "Sequoia Moonlight Dark",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Moonlight Dark. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#111216",
+   "panel": "#0f1014",
+   "card": "#111216",
+   "hover": "#1a1b20",
+   "text": "#868690",
+   "subtext": "#575861",
+   "accent": "#ffbb88",
+   "ok": "#f58ee0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-moonlight-light-variables",
+  "name": "Sequoia Moonlight Light",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Moonlight Light. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#e2e3e8",
+   "panel": "#edeef2",
+   "card": "#e2e3e8",
+   "hover": "#d3d4d9",
+   "text": "#282930",
+   "subtext": "#42434e",
+   "accent": "#d9884a",
+   "ok": "#c94da8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-retro-dark-variables",
+  "name": "Sequoia Retro Dark",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Retro Dark. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#111216",
+   "panel": "#0f1014",
+   "card": "#111216",
+   "hover": "#1a1b20",
+   "text": "#868690",
+   "subtext": "#575861",
+   "accent": "#a27e57",
+   "ok": "#829fa7",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-sequoia-retro-light-variables",
+  "name": "Sequoia Retro Light",
+  "author": "Sequoia-Theme · spicetify (MIT)",
+  "version": "3794699",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Sequoia Retro Light. github.com/Sequoia-Theme/spicetify",
+  "theme": {
+   "base": "#e2e3e8",
+   "panel": "#edeef2",
+   "card": "#e2e3e8",
+   "hover": "#d3d4d9",
+   "text": "#282930",
+   "subtext": "#42434e",
+   "accent": "#8a6539",
+   "ok": "#5f7982",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-winter-halloween",
+  "name": "Winter",
+  "author": "S0D1UM666 · spicetify-winter-theme (MIT)",
+  "version": "b60097a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Winter. github.com/S0D1UM666/spicetify-winter-theme",
+  "theme": {
+   "base": "#0c0712",
+   "panel": "#0b0710",
+   "card": "#1a1026",
+   "hover": "#241330",
+   "text": "#f6ead3",
+   "subtext": "#bfa98d",
+   "accent": "#f07c12",
+   "ok": "#ff9a2e",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-base-purple",
+  "name": "Better Base purple",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Base purple scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#0a0e14",
+   "panel": "#0a0e14",
+   "card": "#1f1f1f",
+   "hover": "#909090",
+   "text": "#ffffff",
+   "subtext": "#f0f0f0",
+   "accent": "#9023d0",
+   "ok": "#6f3c89",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-nord-blue",
+  "name": "Better Nord blue",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Nord blue scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#171a1f",
+   "panel": "#171a1f",
+   "card": "#3b4252",
+   "hover": "#e5e9f0",
+   "text": "#d8dee9",
+   "subtext": "#eceff4",
+   "accent": "#5e81ac",
+   "ok": "#434c5e",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-nord-purp",
+  "name": "Better Nord purp",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Nord purp scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#171a1f",
+   "panel": "#171a1f",
+   "card": "#3b4252",
+   "hover": "#e5e9f0",
+   "text": "#d8dee9",
+   "subtext": "#eceff4",
+   "accent": "#7100d2",
+   "ok": "#8b47c5",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-nord-pink",
+  "name": "Better Nord pink",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Nord pink scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#171a1f",
+   "panel": "#171a1f",
+   "card": "#3b4252",
+   "hover": "#e5e9f0",
+   "text": "#d8dee9",
+   "subtext": "#eceff4",
+   "accent": "#e813c1",
+   "ok": "#a22b8c",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-cherry",
+  "name": "Better Cherry",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Cherry scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#131c26",
+   "panel": "#131c26",
+   "card": "#1f232d",
+   "hover": "#0f1720",
+   "text": "#d98ba1",
+   "subtext": "#d7d7d7",
+   "accent": "#d98ba1",
+   "ok": "#ff84ac",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-coral",
+  "name": "Better Coral",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Coral scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#131c26",
+   "panel": "#131c26",
+   "card": "#21222b",
+   "hover": "#0f1720",
+   "text": "#f88379",
+   "subtext": "#d7d7d7",
+   "accent": "#f88379",
+   "ok": "#fb958b",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-ultrablack",
+  "name": "Better UltraBlack",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, UltraBlack scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#000000",
+   "panel": "#000000",
+   "card": "#000000",
+   "hover": "#111111",
+   "text": "#ffffff",
+   "subtext": "#dedede",
+   "accent": "#dedede",
+   "ok": "#1db954",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-nord",
+  "name": "Better Nord",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Nord scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#2e3440",
+   "panel": "#2e3440",
+   "card": "#2e3440",
+   "hover": "#434c5e",
+   "text": "#d8dee9",
+   "subtext": "#e5e9f0",
+   "accent": "#5e81ac",
+   "ok": "#81a1c1",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-futura",
+  "name": "Better Futura",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Futura scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#2e2837",
+   "panel": "#2e2837",
+   "card": "#2e2837",
+   "hover": "#584e64",
+   "text": "#00ff9c",
+   "subtext": "#dedede",
+   "accent": "#00ff9c",
+   "ok": "#00bf76",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-elementary",
+  "name": "Better Elementary",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, Elementary scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#1d1821",
+   "panel": "#1f1f29",
+   "card": "#2e2837",
+   "hover": "#1d1821",
+   "text": "#c59dff",
+   "subtext": "#dedede",
+   "accent": "#d4516f",
+   "ok": "#f16d8c",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-better-bladerunner",
+  "name": "Better BladeRunner",
+  "author": "daksh2k · Spicetify-stuff (MIT)",
+  "version": "c53c30a",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Better, BladeRunner scheme. github.com/daksh2k/Spicetify-stuff",
+  "theme": {
+   "base": "#181b1e",
+   "panel": "#181b1e",
+   "card": "#17191d",
+   "hover": "#131417",
+   "text": "#dcd88c",
+   "subtext": "#9fbfb7",
+   "accent": "#f6867c",
+   "ok": "#f6867c",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-mcloud-dark",
+  "name": "mcloud",
+  "author": "mcloudHQ · mcloud (MIT)",
+  "version": "0787b5d",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme mcloud. github.com/mcloudHQ/mcloud",
+  "theme": {
+   "base": "#444444",
+   "panel": "#1e1e1e",
+   "card": "#1e1e1e",
+   "hover": "#38383b",
+   "text": "#f5f5f7",
+   "subtext": "#a6a6aa",
+   "accent": "#fa2d48",
+   "ok": "#ff4059",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-base",
+  "name": "Yozakura Hiru Base",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Base scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#a86018",
+   "ok": "#a86018",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-blush",
+  "name": "Yozakura Hiru Blush",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Blush scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#a03868",
+   "ok": "#a03868",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-petal",
+  "name": "Yozakura Hiru Petal",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Petal scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#8830a0",
+   "ok": "#8830a0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-iris",
+  "name": "Yozakura Hiru Iris",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Iris scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#6030a0",
+   "ok": "#6030a0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-wisteria",
+  "name": "Yozakura Hiru Wisteria",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Wisteria scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#4840b0",
+   "ok": "#4840b0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-indigo",
+  "name": "Yozakura Hiru Indigo",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Indigo scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#2858b8",
+   "ok": "#2858b8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-harbour",
+  "name": "Yozakura Hiru Harbour",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Harbour scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#286890",
+   "ok": "#286890",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-sky",
+  "name": "Yozakura Hiru Sky",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Sky scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#2878a8",
+   "ok": "#2878a8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-seafoam",
+  "name": "Yozakura Hiru Seafoam",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Seafoam scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#187870",
+   "ok": "#187870",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-moss",
+  "name": "Yozakura Hiru Moss",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Moss scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#287848",
+   "ok": "#287848",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-starlight",
+  "name": "Yozakura Hiru Starlight",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Starlight scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#887018",
+   "ok": "#887018",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-amber",
+  "name": "Yozakura Hiru Amber",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Amber scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#985818",
+   "ok": "#985818",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-ember",
+  "name": "Yozakura Hiru Ember",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Ember scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#884058",
+   "ok": "#884058",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-crimson",
+  "name": "Yozakura Hiru Crimson",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Crimson scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#983040",
+   "ok": "#983040",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-bloom",
+  "name": "Yozakura Hiru Bloom",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Bloom scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#a02868",
+   "ok": "#a02868",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-hiru-moon",
+  "name": "Yozakura Hiru Moon",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Hiru, Moon scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#d4c4e0",
+   "panel": "#f0e8f5",
+   "card": "#ead8f2",
+   "hover": "#e0d0ec",
+   "text": "#2a1848",
+   "subtext": "#4e3e6e",
+   "accent": "#806030",
+   "ok": "#806030",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-base",
+  "name": "Yozakura Yoru Base",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Base scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#f2d4b8",
+   "ok": "#f2d4b8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-blush",
+  "name": "Yozakura Yoru Blush",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Blush scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#d8aac4",
+   "ok": "#d8aac4",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-petal",
+  "name": "Yozakura Yoru Petal",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Petal scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#b898d0",
+   "ok": "#b898d0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-iris",
+  "name": "Yozakura Yoru Iris",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Iris scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#9080c0",
+   "ok": "#9080c0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-wisteria",
+  "name": "Yozakura Yoru Wisteria",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Wisteria scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#8898c8",
+   "ok": "#8898c8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-indigo",
+  "name": "Yozakura Yoru Indigo",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Indigo scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#6080b8",
+   "ok": "#6080b8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-harbour",
+  "name": "Yozakura Yoru Harbour",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Harbour scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#507098",
+   "ok": "#507098",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-sky",
+  "name": "Yozakura Yoru Sky",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Sky scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#7ab0c8",
+   "ok": "#7ab0c8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-seafoam",
+  "name": "Yozakura Yoru Seafoam",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Seafoam scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#609098",
+   "ok": "#609098",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-moss",
+  "name": "Yozakura Yoru Moss",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Moss scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#7aa898",
+   "ok": "#7aa898",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-starlight",
+  "name": "Yozakura Yoru Starlight",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Starlight scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#e8d870",
+   "ok": "#e8d870",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-amber",
+  "name": "Yozakura Yoru Amber",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Amber scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#d0a870",
+   "ok": "#d0a870",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-ember",
+  "name": "Yozakura Yoru Ember",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Ember scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#b07888",
+   "ok": "#b07888",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-crimson",
+  "name": "Yozakura Yoru Crimson",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Crimson scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#c07888",
+   "ok": "#c07888",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-bloom",
+  "name": "Yozakura Yoru Bloom",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Bloom scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#e098a0",
+   "ok": "#e098a0",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-yozakura-yoru-moon",
+  "name": "Yozakura Yoru Moon",
+  "author": "shunsui18 · yozakura-spicetify (MIT)",
+  "version": "09b4ab9",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Yozakura Yoru, Moon scheme. github.com/shunsui18/yozakura-spicetify",
+  "theme": {
+   "base": "#18203a",
+   "panel": "#2a3450",
+   "card": "#303c5c",
+   "hover": "#3a4868",
+   "text": "#d0daf0",
+   "subtext": "#b0bcd8",
+   "accent": "#e8eef8",
+   "ok": "#e8eef8",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-graphite-graphite",
+  "name": "Graphite",
+  "author": "negahs420 · graphite-spicetify-theme (MIT)",
+  "version": "a07ff84",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Graphite. github.com/negahs420/graphite-spicetify-theme",
+  "theme": {
+   "base": "#0e1013",
+   "panel": "#14161a",
+   "card": "#1c1f24",
+   "hover": "#23272e",
+   "text": "#e6e6e6",
+   "subtext": "#9a9a9a",
+   "accent": "#5fb3a1",
+   "ok": "#74c7b5",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-graphite-dawn",
+  "name": "Graphite Dawn",
+  "author": "negahs420 · graphite-spicetify-theme (MIT)",
+  "version": "a07ff84",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Graphite, Dawn scheme. github.com/negahs420/graphite-spicetify-theme",
+  "theme": {
+   "base": "#120f0d",
+   "panel": "#1b1715",
+   "card": "#251f1c",
+   "hover": "#302823",
+   "text": "#f2e8de",
+   "subtext": "#ab9b8d",
+   "accent": "#e8955b",
+   "ok": "#f0a875",
+   "radius": 8,
+   "font": ""
+  }
+ },
+ {
+  "id": "sp-graphite-frost",
+  "name": "Graphite Frost",
+  "author": "negahs420 · graphite-spicetify-theme (MIT)",
+  "version": "a07ff84",
+  "kind": "theme",
+  "description": "Colours from the Spicetify theme Graphite, Frost scheme. github.com/negahs420/graphite-spicetify-theme",
+  "theme": {
+   "base": "#0a0f16",
+   "panel": "#0f1620",
+   "card": "#172130",
+   "hover": "#1f2b3c",
+   "text": "#e0e8f1",
+   "subtext": "#8d9db2",
+   "accent": "#7aa7e0",
+   "ok": "#94bbea",
+   "radius": 8,
+   "font": ""
+  }
+ }
+]

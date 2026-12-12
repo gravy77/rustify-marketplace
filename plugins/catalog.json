@@ -1,0 +1,34 @@
+[
+  {
+    "id": "better-shuffle", "crate": "better_shuffle", "name": "Better Shuffle", "version": "1.0",
+    "description": "Shuffle without the annoyances: no song again within your last 50, no artist twice in a row. Albums play through, and a song you pick again is kept. Inspired by Spicetify's Shuffle+."
+  },
+  {
+    "id": "intro-skip", "crate": "intro_skip", "name": "Intro & Outro Skip", "version": "1.0",
+    "description": "Start songs 5 to 30 s in, move on before long outros, or sample 15 to 60 s of each song to scan a playlist fast. Inspired by Spicetify's skip-intro extensions."
+  },
+  {
+    "id": "bookmarks", "crate": "bookmarks", "name": "Bookmarks", "version": "1.0",
+    "description": "Save the exact moment in a song and jump straight back to it later. Up to 30 bookmarks, kept between sessions. Inspired by Spicetify's Bookmark."
+  },
+  {
+    "id": "repeat-count", "crate": "repeat_count", "name": "Repeat Count", "version": "1.0",
+    "description": "Play the current song 2, 3 or 5 times, then carry on with the queue. Repeat-one with a limit."
+  },
+  {
+    "id": "listening-stats", "crate": "listening_stats", "name": "Listening Stats", "version": "1.0",
+    "description": "All-time listening time, plays, top artists and top songs, kept on your PC. Inspired by Spicetify's Stats app."
+  },
+  {
+    "id": "skip-learner", "crate": "skip_learner", "name": "Skip Learner", "version": "1.0",
+    "description": "Learns the songs you keep skipping in the first seconds and skips them for you. Listen to one all the way and it's forgiven. Inspired by Spicetify's Trash Bin."
+  },
+  {
+    "id": "music-only", "crate": "music_only", "name": "Music Only", "version": "1.0",
+    "description": "Skips podcast episodes and tracks under a minute, and optionally skits and interludes. Inspired by Spicetify's hide-podcasts extensions."
+  },
+  {
+    "id": "focus-timer", "crate": "focus_timer", "name": "Focus Timer", "version": "1.0",
+    "description": "A Pomodoro timer in the player: music plays while you focus and pauses for each break. 25/5, 50/10 or 15/3 minutes."
+  }
+]
